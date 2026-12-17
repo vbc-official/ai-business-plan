@@ -1,6 +1,6 @@
 {
   "name": "ai-business-plan",
-  "displayName": "AI Business Plan - Lập kế hoạch kinh doanh cho sản phẩm mới",
+  "displayName": "AI Business Plan - Create business plans for new products and ventures | Lập kế hoạch kinh doanh cho sản phẩm mới",
   "version": "1.0.0",
   "author": {
     "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
@@ -8,7 +8,7 @@
   },
   "repository": "https://github.com/vbc-official/ai-business-plan",
   "homepage": "https://github.com/vbc-official/ai-business-plan",
-  "description": "Lập kế hoạch kinh doanh cho sản phẩm mới. Dành cho Người khởi nghiệp.",
+  "description": "Create business plans for new products and ventures. Lập kế hoạch kinh doanh cho sản phẩm mới. Target: Entrepreneurs / Người khởi nghiệp.",
   "logo": "assets/icon.svg",
   "suggestedPrompts": [
     "Cần lập kế hoạch kinh doanh (Business Plan) cho sản phẩm, dịch vụ hoặc startup mới ra mắt",

@@ -14,6 +14,8 @@ metadata:
 
 # AI Business Plan - Lập Kế Hoạch Kinh Doanh Cho Sản Phẩm Mới
 
+> **Language Rule / Quy tắc ngôn ngữ:** Respond in the user's language (English or Vietnamese) or bilingually when requested.
+
 Skill này giúp người khởi nghiệp và đội ngũ phát triển sản phẩm chuyển hóa ý tưởng thành bản kế hoạch kinh doanh có cấu trúc chặt chẽ, định lượng rõ ràng và sẵn sàng trình bày cho nhà đầu tư hoặc ban điều hành.
 
 ## Khi nào kích hoạt (When to Use)
