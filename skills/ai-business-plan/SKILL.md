@@ -12,7 +12,7 @@ metadata:
   version: "1.0.0"
 ---
 
-# AI Business Plan — Lập Kế Hoạch Kinh Doanh Cho Sản Phẩm Mới
+# AI Business Plan - Lập Kế Hoạch Kinh Doanh Cho Sản Phẩm Mới
 
 Skill này giúp người khởi nghiệp và đội ngũ phát triển sản phẩm chuyển hóa ý tưởng thành bản kế hoạch kinh doanh có cấu trúc chặt chẽ, định lượng rõ ràng và sẵn sàng trình bày cho nhà đầu tư hoặc ban điều hành.
 
@@ -34,9 +34,9 @@ Thu thập tối đa 5 nhóm thông tin cốt lõi từ người dùng; nếu th
 1. **Sản phẩm & Giá trị cốt lõi (Value Proposition)**: Tên sản phẩm, vấn đề giải quyết, đối tượng khách hàng mục tiêu (ICP/Persona), lợi thế cạnh tranh.
    - *Smart Default*: Nếu chưa có ICP chi tiết, đề xuất 1 phân khúc B2B SME hoặc B2C đô thị tại Việt Nam có mức sẵn sàng chi trả rõ ràng.
 2. **Mô hình doanh thu & Giá bán (Pricing & Revenue Model)**: Subscription, giao dịch (transaction fee), bán lẻ/sỉ hay freemium; mức giá dự kiến (VNĐ hoặc USD).
-   - *Smart Default*: Đề xuất 2–3 gói giá (Starter / Pro / Enterprise) hoặc giá bán lẻ kèm biên lợi nhuận gộp mục tiêu ngành (SaaS: 70–80%, Thương mại/F&B: 35–55%).
+   - *Smart Default*: Đề xuất 2-3 gói giá (Starter / Pro / Enterprise) hoặc giá bán lẻ kèm biên lợi nhuận gộp mục tiêu ngành (SaaS: 70-80%, Thương mại/F&B: 35-55%).
 3. **Ngân sách & Nguồn lực khởi đầu (Budget & Team)**: Vốn tự có/gọi vốn, quy mô nhân sự nòng cốt, thời gian triển khai (mặc định 12 tháng).
-   - *Smart Default*: Đội ngũ tinh gọn 3–5 người, ngân sách marketing thử nghiệm tháng đầu chiếm 15–25% tổng chi phí vận hành.
+   - *Smart Default*: Đội ngũ tinh gọn 3-5 người, ngân sách marketing thử nghiệm tháng đầu chiếm 15-25% tổng chi phí vận hành.
 4. **Thị trường & Kênh tiếp cận (Market & Channels)**: Khu vực địa lý, kênh thu hút khách hàng dự kiến (Performance Ads, B2B Outbound, Đối tác, Organic).
 5. **Mục tiêu 12 tháng (12-Month Milestones)**: Doanh thu mục tiêu, số lượng khách hàng trả phí hoặc điểm hòa vốn kỳ vọng.
 
@@ -50,15 +50,15 @@ Thực hiện tuần tự 6 bước sau và đảm bảo tính nhất quán số
 2. **Định cỡ Thị trường (TAM / SAM / SOM Sizing)**:
    - Tính **TAM** (Total Addressable Market) theo phương pháp Top-down kết hợp kiểm chứng Bottom-up.
    - Thu hẹp về **SAM** (Serviceable Available Market) theo phân khúc địa lý, ngôn ngữ và kênh phân phối thực tế.
-   - Xác định **SOM** (Serviceable Obtainable Market) trong 12–24 tháng đầu dựa trên năng lực bán hàng và ngân sách marketing.
+   - Xác định **SOM** (Serviceable Obtainable Market) trong 12-24 tháng đầu dựa trên năng lực bán hàng và ngân sách marketing.
 3. **Thiết kế Lộ trình Go-To-Market (GTM Phases)**:
-   - Chia làm 3 giai đoạn: **Phase 1 (Tháng 1–3: Validation & Early Adopters)**, **Phase 2 (Tháng 4–6: Channel Fit & Optimization)**, **Phase 3 (Tháng 7–12: Scale & Retention)**.
+   - Chia làm 3 giai đoạn: **Phase 1 (Tháng 1-3: Validation & Early Adopters)**, **Phase 2 (Tháng 4-6: Channel Fit & Optimization)**, **Phase 3 (Tháng 7-12: Scale & Retention)**.
    - Mỗi giai đoạn nêu rõ: Mục tiêu định lượng, Kênh trọng tâm, Thông điệp chính và Chỉ số cổng chuyển giai đoạn (Stage-gate KPIs).
 4. **Tính toán Unit Economics**:
    - Tính **CAC** (Customer Acquisition Cost), **ARPU / AOV**, **Gross Margin (%)**, **LTV** (Lifetime Value = `(ARPU × Gross Margin %) / Churn Rate` hoặc theo chu kỳ mua lặp lại).
    - Tính tỷ lệ **LTV:CAC** (mục tiêu ≥ 3:1), **CAC Payback Period** (số tháng hoàn vốn CAC, mục tiêu ≤ 12 tháng) và **Break-even Point** (sản lượng/doanh thu hòa vốn).
 5. **Dự phóng Báo cáo Kết quả Kinh doanh 12 tháng (12-Month P&L Projection)**:
-   - Lập bảng theo từng tháng hoặc gộp theo 4 quý (Q1–Q4) gồm: Số khách hàng mới/lũy kế, Doanh thu thuần, Giá vốn hàng bán (COGS), Lợi nhuận gộp, Chi phí vận hành (OPEX: Sales & Marketing, R&D/Product, G&A), EBITDA / Lợi nhuận ròng và Dòng tiền tích lũy.
+   - Lập bảng theo từng tháng hoặc gộp theo 4 quý (Q1-Q4) gồm: Số khách hàng mới/lũy kế, Doanh thu thuần, Giá vốn hàng bán (COGS), Lợi nhuận gộp, Chi phí vận hành (OPEX: Sales & Marketing, R&D/Product, G&A), EBITDA / Lợi nhuận ròng và Dòng tiền tích lũy.
 6. **Xây dựng Ma trận Rủi ro & Giảm thiểu (Risk & Mitigation Matrix)**:
    - Liệt kê tối thiểu 5 rủi ro trọng yếu (Thị trường, Tài chính/Dòng tiền, Sản phẩm/Kỹ thuật, Vận hành, Pháp lý) với Mức độ ảnh hưởng (High/Med/Low), Xác suất xảy ra, Dấu hiệu cảnh báo sớm (Early Warning) và Kế hoạch hành động (Mitigation & Contingency).
 
@@ -76,7 +76,7 @@ Trình bày bản kế hoạch bằng tiếng Việt chuyên nghiệp, cấu tr�
 ### Bảng tham chiếu Công thức & Ngưỡng chuẩn (Reference Benchmarks)
 | Chỉ số | Công thức chuẩn | Ngưỡng lành mạnh (Tham khảo) |
 | :--- | :--- | :--- |
-| **Gross Margin (%)** | `(Doanh thu - COGS) / Doanh thu` | SaaS: 70–85% \| Thương mại/F&B: 35–55% |
+| **Gross Margin (%)** | `(Doanh thu - COGS) / Doanh thu` | SaaS: 70-85% \| Thương mại/F&B: 35-55% |
 | **LTV** | `(ARPU × Gross Margin %) / Churn tháng` | Tối thiểu gấp 3 lần CAC |
 | **LTV : CAC** | `LTV / CAC` | ≥ 3.0x (dưới 2.0x cần tối ưu lại kênh/giá) |
 | **CAC Payback** | `CAC / (ARPU × Gross Margin %)` | ≤ 12 tháng (tối ưu ≤ 6 tháng với SME) |

@@ -1,4 +1,4 @@
-# Templates & Worked Example — AI Business Plan
+# Templates & Worked Example - AI Business Plan
 
 Tài liệu này cung cấp các mẫu cấu trúc sao chép nhanh (copy-ready) và 1 ví dụ hoàn chỉnh bằng tiếng Việt cho skill **AI Business Plan**.
 
@@ -7,7 +7,7 @@ Tài liệu này cung cấp các mẫu cấu trúc sao chép nhanh (copy-ready) 
 ## Template 1: Khung Lean Canvas & TAM/SAM/SOM
 
 ```markdown
-### 1. Lean Canvas — [Tên Sản Phẩm]
+### 1. Lean Canvas - [Tên Sản Phẩm]
 | Thành phần | Nội dung chi tiết |
 | :--- | :--- |
 | **Customer Segments (Phân khúc KH)** | [ICP chính, Early Adopters] |
@@ -23,7 +23,7 @@ Tài liệu này cung cấp các mẫu cấu trúc sao chép nhanh (copy-ready) 
 ### 2. Quy mô Thị trường (TAM / SAM / SOM)
 - **TAM**: `[Số lượng khách hàng tiềm năng toàn thị trường]` × `[Doanh thu/KH/năm]` = `[Giá trị]`
 - **SAM**: `[% phân khúc phục vụ được]` × TAM = `[Giá trị]`
-- **SOM (12–24 tháng)**: `[Số KH mục tiêu thực tế]` × `[ARPU năm]` = `[Giá trị]` (`[%]` SAM)
+- **SOM (12-24 tháng)**: `[Số KH mục tiêu thực tế]` × `[ARPU năm]` = `[Giá trị]` (`[%]` SAM)
 ```
 
 ---
@@ -69,9 +69,9 @@ Tài liệu này cung cấp các mẫu cấu trúc sao chép nhanh (copy-ready) 
   - **SAM**: 18.000 cơ sở tại TP.HCM, Hà Nội, Đà Nẵng sẵn sàng dùng SaaS = **105,8 tỷ VNĐ/năm**.
   - **SOM (12 tháng)**: 350 cơ sở trả phí (~1,94% SAM) × 5,88 triệu/năm = **2,06 tỷ VNĐ ARR**.
 - **GTM 3 Giai đoạn**:
-  - *T1–T3 (Validation)*: Outbound trực tiếp + giới thiệu từ đối tác mỹ phẩm → Mục tiêu 45 khách hàng, hoàn thiện onboarding.
-  - *T4–T6 (Channel Fit)*: Chạy Facebook/TikTok Lead Ads + Webinar quản trị Spa → Đạt 140 khách hàng lũy kế, tối ưu CAC ≤ 2,5 triệu.
-  - *T7–T12 (Scale)*: Chương trình Referral (tặng 1 tháng dùng miễn phí) + mở rộng đội Telesales → Đạt 350 khách hàng cuối T12.
+  - *T1-T3 (Validation)*: Outbound trực tiếp + giới thiệu từ đối tác mỹ phẩm → Mục tiêu 45 khách hàng, hoàn thiện onboarding.
+  - *T4-T6 (Channel Fit)*: Chạy Facebook/TikTok Lead Ads + Webinar quản trị Spa → Đạt 140 khách hàng lũy kế, tối ưu CAC ≤ 2,5 triệu.
+  - *T7-T12 (Scale)*: Chương trình Referral (tặng 1 tháng dùng miễn phí) + mở rộng đội Telesales → Đạt 350 khách hàng cuối T12.
 - **Unit Economics**:
   - CAC = 2,2 triệu VNĐ (`[Giả định]`); Churn tháng = 4% (vòng đời TB 25 tháng).
   - LTV = `(0,49 × 80%) / 4%` = **9,8 triệu VNĐ**.
