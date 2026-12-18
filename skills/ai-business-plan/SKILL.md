@@ -1,15 +1,7 @@
 ---
 name: ai-business-plan
-description: "Lập kế hoạch kinh doanh cho sản phẩm mới (Lean Canvas, TAM/SAM/SOM, GTM, Unit Economics, P&L 12 tháng, Ma trận rủi ro). Kích hoạt khi người khởi nghiệp hoặc quản lý sản phẩm cần xây dựng bản kế hoạch kinh doanh hoàn chỉnh, gọi vốn hoặc đánh giá tính khả thi thương mại."
-metadata:
-  code: "AI-12"
-  title: "AI Business Plan"
-  group: "Tiềm năng"
-  priority: 10
-  target_users: "Người khởi nghiệp"
-  score: 5
-  menu_categories: ["Popular", "Business"]
-  version: "1.0.0"
+description: >-
+  Use when applying AI Business Plan: Lập kế hoạch kinh doanh cho sản phẩm mới (Lean Canvas, TAM/SAM/SOM, GTM, Unit Economics, P&L 12 tháng, Ma trận rủi ro). Kích hoạt khi người khởi nghiệp hoặc quản lý sản phẩm cần xây dựng bản kế hoạch kinh doanh hoàn chỉnh, gọi vốn hoặc đánh giá tính khả thi thương mại.
 ---
 
 # AI Business Plan - Lập Kế Hoạch Kinh Doanh Cho Sản Phẩm Mới
