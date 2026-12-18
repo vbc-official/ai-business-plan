@@ -72,6 +72,14 @@ Khi soạn thảo hoặc xuất bản in văn bản hành chính, hợp đồng,
 
 Mẫu HTML/CSS in A4 chuẩn được đính kèm tại `templates/mau-van-ban-a4-nd30.html`.
 
+## English Overview & Agent Prompts
+
+- **Summary:** Create business plans for new products and ventures
+- **Target Audience:** Entrepreneurs
+- **Operating Manual:** See [skills/ai-business-plan/SKILL.md](./skills/ai-business-plan/SKILL.md) for full English/Vietnamese instructions, smart defaults, and validation checklists.
+- **Sample English Prompts:**
+- *"Use ai-business-plan to create business plans for new products and ventures."*
+
 ---
 
 ## License / Giấy phép

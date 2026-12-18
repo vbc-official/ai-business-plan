@@ -8,7 +8,7 @@
   },
   "repository": "https://github.com/vbc-official/ai-business-plan",
   "homepage": "https://github.com/vbc-official",
-  "description": "Create business plans for new products and ventures. Lập kế hoạch kinh doanh cho sản phẩm mới. Target: Entrepreneurs / Người khởi nghiệp.",
+  "description": "Create business plans for new products and ventures | Lập kế hoạch kinh doanh cho sản phẩm mới",
   "logo": "assets/icon.svg",
   "suggestedPrompts": [
     "Cần lập kế hoạch kinh doanh (Business Plan) cho sản phẩm, dịch vụ hoặc startup mới ra mắt",

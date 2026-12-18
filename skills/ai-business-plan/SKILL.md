@@ -1,7 +1,7 @@
 ---
 name: ai-business-plan
 description: >-
-  Use when applying AI Business Plan: Lập kế hoạch kinh doanh cho sản phẩm mới (Lean Canvas, TAM/SAM/SOM, GTM, Unit Economics, P&L 12 tháng, Ma trận rủi ro). Kích hoạt khi người khởi nghiệp hoặc quản lý sản phẩm cần xây dựng bản kế hoạch kinh doanh hoàn chỉnh, gọi vốn hoặc đánh giá tính khả thi thương mại.
+  Use when you need to create business plans for new products and ventures | Kích hoạt khi cần lập kế hoạch kinh doanh cho sản phẩm mới.
 ---
 
 # AI Business Plan - Lập Kế Hoạch Kinh Doanh Cho Sản Phẩm Mới
